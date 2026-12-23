@@ -10,10 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!--<script
-      async
-      src="https://maps.googleapis.com/maps/api/js?loading=async&key=AIzaSyAYnomew3j0YLMF1lhgmjerUY_rqb2XH4g&libraries=maps,marker"
-    ></script>-->
 </head>
 <body>
   <a class="skip-link" href="#main">Ir al contenido</a>
@@ -26,9 +22,9 @@
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#about">Acerca del evento</a>
-        <a href="#cfp">Convocatoria para manuscritos</a>
-        <a href="#dates">Fechas</a>
         <a href="#topics">Temas</a>
+		<a href="#dates">Fechas</a>
+		<a href="#cfp">Convocatoria</a>
         <a href="#committees">Comité</a>
         <a href="#venue">Sede</a>
         <a class="nav-cta" href="#submission">Enviar</a>
@@ -40,7 +36,6 @@
     <section class="hero" id="home">
       <div class="hero-pattern" aria-hidden="true"></div>
       <div class="container hero-content">
-        <!--<p class="eyebrow">1er foro sobre Procesamiento de Lenguajes de Bajos Recursos</p>-->
         <h1>1er foro sobre Procesamiento de Lenguajes de Bajos Recursos<br><span>2027</span></h1>
         <div class="hero-meta">
           <span>📍 Ciudad de México</span>
@@ -51,13 +46,12 @@
           <a class="button button-primary" href="#submission">Envío de manuscritos <span aria-hidden="true">↗</span></a>
           <a class="button button-ghost" href="#cfp">Convocatoria para envío de manuscritos</a>
         </div>
-        <!--<p class="hero-note">Sistema para envío de manuscritos: EasyChair · Proceedings: [Por ser anunciado]</p>-->
       </div>
     </section>
 
     <section class="date-strip" id="dates">
       <div class="container date-grid">
-        <article><span class="date-label">Envío de manuscritos</span><strong>01-Ene-2027 al 31-Ene-2027</strong></article>
+        <article><span class="date-label">Envío de manuscritos y resúmenes</span><strong>01-Ene-2027 al 31-Ene-2027</strong></article>
         <article><span class="date-label">Notificación</span><strong>20-Feb-2027</strong></article>
         <article><span class="date-label">Envío final</span><strong>07-Mar-2027</strong></article>
         <article><span class="date-label">Evento</span><strong>02-Abr-2027</strong></article>
@@ -70,55 +64,19 @@
           <h2>Acerca de la conferencia</h2>
         </div>
         <div class="prose">
-          <p align="justify">El 1er foro sobre Procesamiento de Lenguajes de Bajos Recursos es un foro académico que ofrece un espacio para la difusión, el intercambio de ideas y la colaboración en torno a propuestas de investigación, aplicaciones o usos de tecnologías relacionadas con el PLN para lenguajes de bajos recursos. Entre estos lenguajes se encuentran lenguas indígenas tanto nacionales como extranjeras.</p>
-          <p align="justify">El programa del foro académico consiste en presentaciones de trabajos selectos para publicación, presentaciones de propuestas de estudiantes (de licenciatura o posgrado), así como charlas por parte de invitados especiales.</p>
+          <p align="justify">El 1er foro sobre Procesamiento de Lenguajes de Bajos Recursos es un foro académico que ofrece un espacio para la difusión, el intercambio de ideas y la colaboración en torno a propuestas de investigación, aplicaciones o usos de tecnologías relacionadas con el Procesamiento de Lenguaje Natural (PLN) para lenguajes de bajos recursos. Distintas lenguas nativas tanto de México como de otros países se encuentran entre estos lenguajes.</p>
+          <p align="justify">El programa del foro académico consiste en presentaciones de trabajos selectos para publicación, presentaciones de propuestas de estudiantes (de licenciatura o posgrado) o investigadores, así como charlas por parte de invitados especiales.</p>
         </div>
       </div>
     </section>
-
-    <section class="section section-tint" id="cfp">
+	
+	    <section class="section" id="topics">
       <div class="container">
         <div class="section-heading">
-          <!--<p class="section-kicker">Convocatoria para contribuciones</p>-->
-          <h2>Convocatoria para envío de manuscritos</h2>
-
-          <p align="justify">
-            Se aceptan manuscritos con propuestas novedosas de modelos o métodos para el Procesamiento de Lenguaje Natural (PLN)
-            en el contexto de lenguajes de bajos recursos o en su defecto de aplicaciones o usos de tecnologías relacionadas con el PLN
-            de una manera novedosa en el contexto de lenguajes de bajos recursos.
-          </p>
-
-          <p align="justify">
-            
-          </p>
-        </div>
-        <div class="cfp-grid">
-          <article class="info-card">
-            <span class="card-number">01</span>
-            <h3>Manuscritos para publicación</h3>
-            <p>Full papers presenting completed, original research and substantial technical contributions.</p>
-          </article>
-          <article class="info-card">
-            <span class="card-number">03</span>
-            <h3>Posters & demos</h3>
-            <p>Descriptions of prototypes, tools, datasets, and interactive systems (if applicable).</p>
-          </article>
-        </div>
-        <div class="callout">
-          <div><strong>Review policy</strong><p>[Specify single-blind / double-blind review, anonymity rules, and author guidelines.]</p></div>
-          <a href="#submission" class="text-link">Submission instructions →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="topics">
-      <div class="container">
-        <div class="section-heading">
-          <!--<p class="section-kicker">Alcance</p>-->
           <h2>Temas de interés</h2>
           <p>Se aceptarán propuestas sobre los siguientes temas:
-		  <ul>
-		     <li>Modelos, análisis y/o métodos para procesamiento de lenguajes de bajos recursos:
+		  
+		  <br><u>Modelos, análisis y/o métodos para procesamiento de lenguajes de bajos recursos:</u>
 			 <div class="topic-grid">
              <div class="topic">Tokenizadores y otros métodos de preproceso.</div>
              <div class="topic">Segmentación de texto.</div>
@@ -128,8 +86,8 @@
 			 <div class="topic">Modelos de lenguaje.</div>
 			 <div class="topic">Desarrollo de corpus.</div>
              </div>
-			 </li>
-			 <li>Aplicaciones para procesamiento de lenguajes de bajos recursos:
+		  
+		  <br><u>Aplicaciones para procesamiento de lenguajes de bajos recursos:</u>
 			 <div class="topic-grid">
              <div class="topic">Traductores.</div>
              <div class="topic">Asistentes.</div>
@@ -139,8 +97,7 @@
 			 <div class="topic">Uso de Tecnologías de la información y de la comunicación (TIC's).</div>
 			 <div class="topic">Aplicaciones de impacto social.</div>
              </div>
-			 </li>
-		  </ul>
+		  
 		  </p>  
 		  
         </div>
@@ -148,60 +105,191 @@
         
       </div>
     </section>
+	
+	<section class="section section-tint" id="program">
+      <div class="container two-col">
+        <div>
+		<h2>Programa del evento</h2></div>
+        <div class="prose">
+        <style>
+        .schedule-table {
+              width: 100%;
+              border-collapse: collapse;
+              font-family: Arial, sans-serif;
+              font-size: 16px;
+              table-layout: fixed;
+        }
+        .schedule-table th,
+        .schedule-table td {
+              border: 1px solid #000;
+              padding: 7px 9px;
+              vertical-align: middle;
+        }
+        /* Encabezado */
+        .schedule-table thead th {
+              background-color: #f4c431;
+              font-weight: bold;
+        }
+        /* Ancho de las columnas */
+        .schedule-table .time {
+              width: 34%;
+              text-align: center;
+              font-weight: bold;
+              white-space: nowrap;
+        }
+        .schedule-table .activity {
+              width: 66%;
+              text-align: right;
+        }
+        /* Colores de las filas */
+        .schedule-table .blue-row {
+              background-color: #a9c4ed;
+        }
+        .schedule-table .gray-row {
+              background-color: #c9c9c9;
+        }
+        /* Ajustes para pantallas pequeñas */
+        @media (max-width: 600px) {
+        .schedule-table {
+              font-size: 13px;
+        }
+        .schedule-table .time {
+              white-space: normal;
+        }
+        }
+        </style>
+		<table class="schedule-table">
+			<thead>
+				<tr>
+					<th class="time">Hora</th>
+					<th class="activity">Actividad</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td class="time">10:00 a.m. - 10:30 a.m.</td>
+					<td class="activity">Presentación y charla introductoria</td>
+				</tr>
+				<tr class="blue-row">
+					<td class="time">10:30 a.m. - 11:30 a.m.</td>
+					<td class="activity">Charla magistral #1</td>
+				</tr>
+				<tr>
+					<td class="time">11:30 a.m. - 12:30 p.m.</td>
+					<td class="activity">Ponencias grupo #1</td>
+				</tr>
+				<tr class="gray-row">
+					<td class="time">12:30 p.m. - 1:00 p.m.</td>
+					<td class="activity">Receso</td>
+				</tr>
+				<tr>
+					<td class="time">1:00 p.m. - 2:00 p.m.</td>
+					<td class="activity">Ponencias grupo #2</td>
+				</tr>
+				<tr>
+					<td class="time">2:00 p.m. - 4:00 p.m.</td>
+					<td class="activity">Ponencias grupo #3</td>
+				</tr>
+				<tr class="blue-row">
+					<td class="time">4:00 p.m. - 5:00 p.m.</td>
+					<td class="activity">Charla magistral #2</td>
+				</tr>
+                <tr>
+					<td class="time">5:00 p.m. - 6:00 p.m.</td>
+					<td class="activity">Ponencias grupo #4</td>
+				</tr>
+			</tbody>
+		</table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="cfp">
+      <div class="container">
+        <div class="cfp-grid">
+          <article class="info-card">
+            <span class="card-number">01</span>
+            <h3>Manuscritos para publicación</h3>
+            <p>
+			Se aceptan manuscritos en inglés o español con contribuciones de investigación originales en alguno de los temas
+			descritos en la sección <a href="#topics">temas</a>.
+			<br> Aquellos trabajos aceptados por un comité de revisión serán publicados en la revista 
+			<i><a href="https://www.rcs.cic.ipn.mx/">Research in Computing Science</a></i> y aquellos trabajos de mayor calidad serán publicados
+			en la revista <i><a href="https://cys.cic.ipn.mx/index.php/CyS/about">Computación y Sistemas</a></i>.
+			</p>
+          </article>
+          <article class="info-card">
+            <span class="card-number">02</span>
+            <h3>Resúmenes de propuestas</h3>
+            <p>Se aceptan resúmenes con contribuciones originales en alguno de los temas
+			descritos en la sección <a href="#topics">temas</a> para ser presentados durante el evento de este foro académico. Los autores de aquellas propuestas aceptadas recibirán una constancia por impartir su ponencia.</p>
+          </article>
+        </div>
+        <div class="callout">
+          <!--<div><strong>Política de revisión</strong><p>Se considerará una revisión a doble ciego. </p></div>-->
+          <a href="#submission" class="text-link">Instrucciones de envío →</a>
+        </div>
+      </div>
+    </section>
 
     <section class="section section-dark" id="submission">
       <div class="container submission-layout">
         <div>
-          <p class="section-kicker section-kicker-light">Contribute to the event</p>
-          <h2>Submission guidelines</h2>
-          <p>All submissions will be handled through EasyChair. Please consult the author guidelines before submitting your work.</p>
+          <h2>Instrucciones para el envío de manuscritos</h2>
           <ul class="guideline-list">
-            <li><span>01</span> Prepare your manuscript using the official template: <a href="#" data-placeholder-link>Download template (add link)</a>.</li>
-            <li><span>02</span> Check the page limit, formatting, and anonymity requirements.</li>
-            <li><span>03</span> Submit your paper through the conference's EasyChair page.</li>
+            <li><span>01</span> Límite de páginas: 10.</li>
+            <li><span>02</span> Utiliza alguna de las siguientes plantillas
+			                    <br><i>Research in Computing Science</i>: <a href="https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27852136/data/Microsoft%20Word%20Proceedings%20Template%20ZIP" data-placeholder-link>Plantilla de Word</a> | <a href="https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27851904/data/LaTeX2e%20Proceedings%20Template%20ZIP">Plantilla de LaTeX</a>.
+								<br><i>Computación y Sistemas</i>: <a href="https://cys.cic.ipn.mx/cys/CyS-template.docx" data-placeholder-link>Plantilla de Word</a> | <a href="https://cys.cic.ipn.mx/cys/LATEX.ZIP" data-placeholder-link>Plantilla de LaTeX</a>.
+			</li>
+            <li><span>03</span> Envía tu manuscrito a través del portal de <i>EasyChair</i>.</li>
           </ul>
         </div>
         <aside class="submission-box">
           <span class="submission-icon">↗</span>
-          <h3>Ready to submit?</h3>
-          <p>The submission portal will open on [submission opening date].</p>
-          <a class="button button-primary button-wide" id="easychair-link" href="https://easychair.org/" target="_blank" rel="noopener">Go to EasyChair</a>
-          <small>Replace the link with the conference-specific EasyChair URL once your conference is approved and configured.</small>
+          <h3>¿Listo para el envío?</h3>
+          <a class="button button-primary button-wide" id="easychair-link" href="https://easychair.org/" target="_blank" rel="noopener">Ir a <i>EasyChair</i></a>
         </aside>
       </div>
     </section>
+	
+	<section class="section section-dark" id="abstract">
+      <div class="container submission-layout">
+        <div>
+          <h2>Instrucciones para el envío de resúmenes</h2>
+          <ul class="guideline-list">
+            <li><span>01</span> Incluir los siguientes datos (adicionales al resumen): título, nombres de los autores, institución de adscripción y 3 a 5 palabras clave.</li>
+            <li><span>02</span> Resumen resaltando la novedad de la propuesta y los resultados obtenidos con un máximo de 500 palabras. 
+			                    <br> Es posible incluir un máximo de 2 figuras (opcionales) y una tabla (opcional) para complementar la información en el resumen.
+			</li>
+            <li><span>03</span> Prepara y envía tu resumen (puntos 01 y 02) en un documento en formato PDF al siguiente correo electrónico: <a href="mailto:ulises.rodriguez.dominguez@ciencias.unam.mx">ulises.rodriguez.dominguez@ciencias.unam.mx</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+	
 
     <section class="section" id="committees">
       <div class="container">
         <div class="section-heading">
-          <!--<p class="section-kicker">People</p>-->
-          <h2>Organizadores y comités</h2>
-          <!--<p>Names and affiliations will be updated as the committees are confirmed.</p>-->
+          <h2>Organización del evento</h2>
         </div>
         <div class="committee-grid">
-          <article class="committee-card"><h3>Comité organizador</h3>
+          <article class="committee-card"><h3>Organizadores</h3>
 		     <p>
 			    <br>Dr. Ulises Rodríguez Domínguez, Facultad de Ciencias, UNAM.
 				<br>Dr. Víctor Germán Mijangos de la Cruz, Facultad de Ciencias, UNAM.
 			 </p>
 		  </article>
-          <article class="committee-card"><h3>Comité de revisores</h3>
+          <article class="committee-card"><h3>Comité del programa</h3>
 		      <p>
-			     <br>
+			     <br>Dra. María Ximena Gutiérrez Vásques, CEIICH, UNAM.
+				 <br>Dr. Adrián Pastor López Monroy, Centro de Investigación en Matemáticas.
+				 <br>Dra. Cecilia Reyes Peña, UPIIT, Instituto Politécnico Nacional.
+				 <br>Dra. Helena Gómez Adorno, IIMAS, UNAM.
+				 <br>Dr. Víctor Germán Mijangos de la Cruz, Facultad de Ciencias, UNAM.
 			  </p>
 		  </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="program">
-      <div class="container two-col">
-        <div>
-		<!--<p class="section-kicker">At a glance</p>-->
-		<h2>Programa e invitados especiales</h2></div>
-        <div class="prose">
-          <p>Programa del evento:</p>
-          <p><strong></strong><br>[Add a link to the program PDF or online schedule when available.]</p>
         </div>
       </div>
     </section>
@@ -219,30 +307,19 @@
 		  </p>
 		  <p>Localidad en <i>OpenStreetMap</i>:</p>
 		  <iframe width="100%" height="300" style="border:0" loading="lazy"
-                  src="https://www.openstreetmap.org/export/embed.html?bbox=-99.1910%2C19.3190%2C-99.1710%2C19.3295&layer=mapnik&marker=19.3242838%2C-99.1810107">
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-99.1910%2C19.3190%2C-99.1710%2C19.3295&layer=mapnik&marker=19.324852%2C-99.179292">
           </iframe>
           <p>
-          <a href="https://www.openstreetmap.org/?mlat=19.3242838&mlon=-99.1810107#map=16/19.3242838/-99.1810107" target="_blank">
+          <a href="https://www.openstreetmap.org/?mlat=19.3242838&mlon=-99.1810107#map=16/19.324852/-99.179292" target="_blank">
              Ver mapa en pantalla completa
           </a>
           </p>
-          <!--<p>Localidad en Google Maps:</p>
-		  <gmp-map center="19.3242838,-99.1810107" zoom="15" map-id="DEMO_MAP_ID" style="height: 300px">
-		     <gmp-advanced-marker position="19.3242838,-99.1810107" title="Facultad de Ciencias"></gmp-advanced-marker>
-          </gmp-map>-->
           <p><strong>Contacto</strong><br><a href="mailto:ulises.rodriguez.dominguez@ciencias.unam.mx">ulises.rodriguez.dominguez@ciencias.unam.mx</a></p>
         </div>
       </div>
     </section>
   </main>
 
-  <!--<footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>[Conference Name] [Year]</strong><p>International Conference on Natural Language Processing</p></div>
-      <div class="footer-links"><a href="#home">Back to top ↑</a><a href="#submission">Submission</a><a href="mailto:[contact-email]">Contact</a></div>
-      <p class="copyright">© [Year] [Organizing institution]. All rights reserved.</p>
-    </div>
-  </footer>-->
   <script src="js/main.js"></script>
 </body>
 </html>
