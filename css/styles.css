@@ -31,7 +31,7 @@ a { color: var(--blue); }
 .main-nav a:hover, .footer-links a:hover { color: var(--cyan); }
 .main-nav .nav-cta { padding: 10px 17px; border-radius: 999px; color: white; background: var(--navy); }
 .menu-toggle { display: none; border: 0; background: transparent; color: var(--navy); font-size: 1.5rem; cursor: pointer; }
-.hero { position: relative; overflow: hidden; color: white; background: linear-gradient(115deg, #10243a 0%, #173d59 58%, #1d6172 100%); }
+.hero { position: relative; overflow: hidden; color: white; background: linear-gradient(115deg, #10243a 0%, #173d59 58%, #1d6172 100%); background-image: url("Logo_FC_Color.png");}
 .hero-pattern { position: absolute; inset: 0; opacity: .18; background-image: radial-gradient(circle at 1px 1px, #b8e7e8 1px, transparent 0); background-size: 28px 28px; mask-image: linear-gradient(90deg, black, transparent 85%); }
 .hero-content { position: relative; padding-block: 104px 92px; max-width: var(--max-width); }
 .eyebrow, .section-kicker { margin: 0 0 14px; color: var(--cyan); font-size: .76rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
