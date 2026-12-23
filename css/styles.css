@@ -23,8 +23,8 @@ a { color: var(--blue); }
 .skip-link:focus { left: 10px; }
 .site-header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
 .nav-wrap { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--navy); background-image: url("Logo_FC_Color.png"); text-decoration: none; line-height: 1.05; font-family: "Manrope", sans-serif; font-size: .86rem; }
-.brand-mark { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 12px; color: white; font-weight: 800; letter-spacing: -.05em; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--navy); text-decoration: none; line-height: 1.05; font-family: "Manrope", sans-serif; font-size: .86rem; }
+.brand-mark { display: grid; place-items: center; width: 100px; height: 43px; border-radius: 12px; color: white; background: var(--navy); font-weight: 800; letter-spacing: -.05em; }
 .brand-name strong { font-weight: 800; }
 .main-nav { display: flex; align-items: center; gap: 23px; }
 .main-nav a { color: #34495a; text-decoration: none; font-size: .88rem; font-weight: 600; }
