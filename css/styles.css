@@ -131,3 +131,48 @@ h2 { margin: 0; color: var(--navy); font-family: "Manrope", sans-serif; font-siz
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+.schedule-table {
+	  width: 100%;
+	  border-collapse: collapse;
+	  font-family: Arial, sans-serif;
+	  font-size: 16px;
+	  table-layout: fixed;
+}
+.schedule-table th,
+.schedule-table td {
+	  border: 1px solid #000;
+	  padding: 7px 9px;
+	  vertical-align: middle;
+}
+/* Encabezado */
+.schedule-table thead th {
+	  background-color: #f4c431;
+	  font-weight: bold;
+}
+/* Ancho de las columnas */
+.schedule-table .time {
+	  width: 34%;
+	  text-align: center;
+	  font-weight: bold;
+	  white-space: nowrap;
+}
+.schedule-table .activity {
+	  width: 66%;
+	  text-align: right;
+}
+/* Colores de las filas */
+.schedule-table .blue-row {
+	  background-color: #a9c4ed;
+}
+.schedule-table .gray-row {
+	  background-color: #c9c9c9;
+}
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 600px) {
+.schedule-table {
+	  font-size: 13px;
+}
+.schedule-table .time {
+	  white-space: normal;
+}
+}
